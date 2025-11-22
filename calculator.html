@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form>
+            <input type="text" id="display">
+            <br>
+            <input class="btn clear" type="button" value="AC" onclick="clearvalues()">
+            <input class="btn nmbr" type="button" value="DE" onclick="backspace()">
+            <input class="btn oprtr" type="button" value="%" onclick="btnclick(value)">
+            <input class="btn oprtr" type="button" value="/" onclick="btnclick(value)">
+            <br>
+            <input class="btn nmbr" type="button" value="7" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="8" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="9" onclick="btnclick(value)">
+            <input class="btn oprtr" type="button" value="*" onclick="btnclick(value)">
+            <br>
+            <input class="btn nmbr" type="button" value="4" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="5" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="6" onclick="btnclick(value)">
+            <input class="btn oprtr" type="button" value="-" onclick="btnclick(value)">
+            <br>
+            <input class="btn clear" type="button" value="1" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="2" onclick="btnclick(value)">
+            <input class="btn result" type="button" value="3" onclick="btnclick(value)">
+            <input class="btn oprtr" type="button" value="+" onclick="btnclick(value)">
+            <br>
+            <input class="btn clear" type="button" value="00" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="0" onclick="btnclick(value)">
+            <input class="btn nmbr" type="button" value="." onclick="btnclick(value)">
+            <input class="btn result" type="button" value="=" onclick="findresult()">
+        </form>
+    </div>
+    <script src="calc.js"></script>
+</body>
+</html>
